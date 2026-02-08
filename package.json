@@ -1,0 +1,12 @@
+{
+  "name": "unlock-bot",
+  "version": "1.0.0",
+  "main": "full_bot.js",
+  "scripts": {
+    "start": "node full_bot.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.12.0",
+    "axios": "^1.4.0"
+  }
+}
